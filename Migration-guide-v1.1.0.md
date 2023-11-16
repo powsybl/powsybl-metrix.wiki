@@ -1,12 +1,16 @@
 # Breaking changes
 
-## IIDM
+## Features and fixes
 
 ### Flow ts must not be included in post processing ts 
 
 TODO
 
 ### Mapping script handling with super class of TimeSeriesDslLoader
+
+TODO
+
+### Add DataTableStore to MetrixAnalysis constructor
 
 TODO
 
