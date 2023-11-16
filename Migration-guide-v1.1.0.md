@@ -6,6 +6,10 @@
 
 TODO
 
+### Mapping script handling with super class of TimeSeriesDslLoader
+
+TODO
+
 # Quality
 
 
