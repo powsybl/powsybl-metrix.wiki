@@ -21,3 +21,14 @@ TimeSeriesMapperParameters parameters = new TimeSeriesMapperParameters(store.get
 TimeSeriesMapper mapper = new TimeSeriesMapper(config, parameters, network, logger);
 mapper.mapToNetwork(store, observers);
 ```
+
+## TimeSeriesDslLoader
+
+Since the default value of the parameter `all_versions` has been inverted from `false` to `true`, you might want to add the parameter `all_versions = false` in groovy script when statistics must be computed on launched range/versions only, for example:
+```
+min(ts['ts name'], all_versions = false)
+max(ts['ts name'], all_versions = false)
+sum(ts['ts name'], all_versions = false)
+avg(ts['ts name'], all_versions = false)
+median(ts['ts name'], all_versions = false)
+```
