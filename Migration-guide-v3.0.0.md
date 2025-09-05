@@ -14,3 +14,8 @@ The following classes have been moved:
 |`TimeSeriesMetadataIndex`|`com.powsybl.metrix.mapping.exception`|`com.powsybl.metrix.mapping.timeseries`|
 |`TimeSeriesMappingException`|`com.powsybl.metrix.mapping`|`com.powsybl.metrix.mapping.exception`|
 
+
+## Method removal
+The following deprecated methods were removed:
+- `importTimeSeries(List<TimeSeries> timeSeriesList, int version, boolean overwriteExisting, boolean append)`
+- `importTimeSeries(BufferedReader reader, boolean overwriteExisting, boolean append)`
