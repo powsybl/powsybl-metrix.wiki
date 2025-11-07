@@ -19,3 +19,9 @@ The following classes have been moved:
 The following deprecated methods were removed:
 - `importTimeSeries(List<TimeSeries> timeSeriesList, int version, boolean overwriteExisting, boolean append)`
 - `importTimeSeries(BufferedReader reader, boolean overwriteExisting, boolean append)`
+
+
+# Deprecations
+
+## Exceptions
+The exception classes `TimeSeriesMetadataNotFoundException` and `TimeSeriesStoreNotFoundException` are now deprecated, they should be defined in the user applications.
