@@ -5,6 +5,17 @@ PowSyBl-Metrix now only supports Java 21 and higher. Please check that your inst
 
 For example, if you are using Ubuntu 20.04 LTS and the preinstalled Maven version, you will need to upgrade your Maven version too at least up to a version 3.9.x.
 
+## Computation by range
+The following methods were removed: 
+- `ComputationRange.getFirstVariant()`
+- `ComputationRange.setFirstVariant(int)`
+- `ComputationRange.getVariantCount()`
+- `ComputationRange.setVariantCount(int)`
+
+Instead, users should now use the methods
+- `ComputationRange.getRanges()`
+- `ComputationRange.setRanges(List<Range<Integer>>)`
+
 ## Creation of `powsybl-metrix-commons`
 A new artifact has been added:
 ```xml
